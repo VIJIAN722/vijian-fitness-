@@ -1,0 +1,5 @@
+VIJIAN FITNESS — BUILD STATUS
+
+Se reconstruyó la app con un conjunto de pantallas Compose autocontenido para eliminar dependencias de pantallas/ViewModels ausentes en el código original. Se incluyó CI para compilar un APK debug en GitHub Actions.
+
+ESTADO: preparado para primer build remoto; compilación no verificada en este entorno porque no hay Android SDK ni Gradle instalados. No afirmar que el APK está probado hasta que Actions termine en verde.

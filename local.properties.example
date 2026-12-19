@@ -1,0 +1,4 @@
+   KEYSTORE_PATH=../keystore.jks
+   KEYSTORE_PASSWORD=tu_password
+   KEY_ALIAS=tu_alias
+   KEY_PASSWORD=tu_password
